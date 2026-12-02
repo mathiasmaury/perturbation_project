@@ -2,7 +2,7 @@
 
 Comparison between first-order perturbation theory (FOPT) and Monte Carlo simulations (OpenMC) in an infinite homogeneous $^{235}\text{U}/^{238}\text{U}$ medium.
 
-The entire methodology, mathematical formulation, and analysis of results are detailed in the report **`projet_perturbations.pdf`**.
+The entire methodology, mathematical formulation, and analysis of results are detailed in the report **`perturbation_project.pdf`**.
 
 ## Repository files
 
